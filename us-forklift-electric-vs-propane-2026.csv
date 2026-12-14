@@ -1,0 +1,52 @@
+state,padd_region,industrial_kwh_2026_cents,industrial_kwh_2025_cents,yoy_electricity_change_pct,propane_usd_per_gal,propane_padd_estimate,annual_electric_cost_usd,annual_propane_cost_usd,annual_savings_usd,simple_payback_years
+Alabama,PADD 3,7.98,7.77,2.7,3.726,false,778,7936,7158,2.1
+Alaska,PADD 5,23.40,19.85,17.9,3.650,true,2282,7775,5493,2.7
+Arizona,PADD 5,7.94,8.26,-3.9,3.150,true,774,6710,5936,2.5
+Arkansas,PADD 3,7.06,6.77,4.3,2.728,false,688,5811,5123,2.9
+California,PADD 5,21.48,21.13,1.7,3.550,true,2094,7562,5468,2.7
+Colorado,PADD 4,9.68,9.04,7.1,2.526,false,944,5380,4436,3.4
+Connecticut,PADD 1A,17.88,19.07,-6.2,4.328,false,1743,9219,7476,2.0
+Delaware,PADD 1B,11.44,9.50,20.4,3.949,false,1115,8411,7296,2.1
+District of Columbia,PADD 1B,19.42,13.88,39.9,3.689,true,1893,7858,5965,2.5
+Florida,PADD 1C,9.20,8.89,3.5,5.168,false,897,11008,10111,1.5
+Georgia,PADD 1C,8.68,8.14,6.6,3.308,false,846,7046,6200,2.4
+Hawaii,PADD 5,38.18,31.33,21.9,4.250,true,3723,9053,5330,2.8
+Idaho,PADD 4,8.40,8.10,3.7,2.774,false,819,5909,5090,2.9
+Illinois,PADD 2,10.61,9.65,9.9,2.036,false,1034,4337,3303,4.5
+Indiana,PADD 2,9.20,8.63,6.6,2.738,false,897,5832,4935,3.0
+Iowa,PADD 2,7.79,7.45,4.6,1.777,false,760,3785,3025,5.0
+Kansas,PADD 2,8.34,8.01,4.1,2.289,false,813,4876,4063,3.7
+Kentucky,PADD 2,7.46,6.82,9.4,2.930,false,727,6241,5514,2.7
+Louisiana,PADD 3,6.58,6.29,4.6,3.156,true,642,6722,6080,2.5
+Maine,PADD 1A,15.36,14.59,5.3,3.706,false,1498,7894,6396,2.3
+Maryland,PADD 1B,14.80,12.20,21.3,3.951,false,1443,8416,6973,2.2
+Massachusetts,PADD 1A,19.84,19.09,3.9,3.775,false,1934,8041,6107,2.5
+Michigan,PADD 2,9.31,8.53,9.1,2.494,false,908,5312,4404,3.4
+Minnesota,PADD 2,9.79,9.32,5.0,2.159,false,955,4599,3644,4.1
+Mississippi,PADD 3,7.60,7.28,4.4,3.222,false,741,6863,6122,2.5
+Missouri,PADD 2,8.93,8.44,5.8,2.316,false,871,4933,4062,3.7
+Montana,PADD 4,7.03,7.12,-1.3,2.385,false,685,5080,4395,3.4
+Nebraska,PADD 2,8.63,8.26,4.5,1.830,false,841,3898,3057,4.9
+Nevada,PADD 5,8.85,8.32,6.4,2.950,true,863,6284,5421,2.8
+New Hampshire,PADD 1A,17.90,16.72,7.1,3.875,false,1745,8254,6509,2.3
+New Jersey,PADD 1B,15.20,13.78,10.3,4.125,false,1482,8786,7304,2.1
+New Mexico,PADD 3,5.31,6.05,-12.2,3.156,true,518,6722,6204,2.4
+New York,PADD 1B,10.31,9.88,4.4,3.811,false,1005,8117,7112,2.1
+North Carolina,PADD 1C,8.01,7.80,2.7,3.666,false,781,7809,7028,2.1
+North Dakota,PADD 2,8.20,7.60,7.9,1.855,false,799,3951,3152,4.8
+Ohio,PADD 2,10.22,8.16,25.2,2.869,false,996,6111,5115,2.9
+Oklahoma,PADD 2,7.06,6.17,14.4,2.481,false,688,5285,4597,3.3
+Oregon,PADD 5,8.39,8.26,1.6,2.950,true,818,6284,5466,2.7
+Pennsylvania,PADD 1B,10.76,9.11,18.1,3.288,false,1049,7003,5954,2.5
+Rhode Island,PADD 1A,21.46,21.19,1.3,4.090,false,2092,8712,6620,2.3
+South Carolina,PADD 1C,7.88,7.27,8.4,3.720,true,768,7924,7156,2.1
+South Dakota,PADD 2,9.50,8.69,9.3,1.992,false,926,4243,3317,4.5
+Tennessee,PADD 2,6.83,6.73,1.5,3.426,false,666,7297,6631,2.3
+Texas,PADD 3,6.79,6.34,7.1,3.267,false,662,6959,6297,2.4
+Utah,PADD 4,8.58,8.55,0.4,2.528,true,837,5385,4548,3.3
+Vermont,PADD 1A,12.92,12.11,6.7,3.938,false,1260,8388,7128,2.1
+Virginia,PADD 1C,10.05,9.36,7.4,3.752,false,980,7992,7012,2.1
+Washington,PADD 5,7.21,6.99,3.1,2.950,true,703,6284,5581,2.7
+West Virginia,PADD 1C,8.25,8.10,1.9,3.720,true,804,7924,7120,2.1
+Wisconsin,PADD 2,9.69,9.03,7.3,2.144,false,945,4567,3622,4.1
+Wyoming,PADD 4,8.72,8.66,0.7,2.528,true,850,5385,4535,3.3

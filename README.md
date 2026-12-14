@@ -1,0 +1,1 @@
+# plantcapex-us-forklift-energy-index

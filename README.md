@@ -1,5 +1,7 @@
 # 50-State U.S. Forklift Electric vs. Propane Cost Index (2026)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25367755.svg)](https://doi.org/10.5281/zenodo.25367755)
+
 Open-data CSV dataset benchmarking annual energy operating costs and simple CapEx payback for a single-shift 5,000 lb Class I electric forklift vs. a Class IV/V LP propane forklift across all 50 U.S. states and the District of Columbia.
 
 - **Full Interactive Study & Methodology:** [PlantCapEx — 50-State U.S. Forklift Electric vs. Propane Cost Index](https://plantcapex.com/guides/state-forklift-electric-vs-propane-cost-index)
@@ -43,4 +45,4 @@ Open-data CSV dataset benchmarking annual energy operating costs and simple CapE
 
 ## Citation
 
-> PlantCapEx (2026). *50-State U.S. Forklift Electric vs. Propane Cost Index (EIA Sep/Dec 2026 Data)*. https://plantcapex.com/guides/state-forklift-electric-vs-propane-cost-index
+> PlantCapEx (2026). *50-State U.S. Forklift Electric vs. Propane Cost Index (EIA Sep/Dec 2026 Data)* [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25367755 — Full study: https://plantcapex.com/guides/state-forklift-electric-vs-propane-cost-index

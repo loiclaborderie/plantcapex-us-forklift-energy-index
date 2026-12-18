@@ -21,7 +21,7 @@ Open-data CSV dataset benchmarking annual energy operating costs and simple CapE
 ## Key Findings (2026)
 
 - **U.S. National Average Savings:** `$5,103/truck/year` (`$891/yr` electricity vs. `$5,994/yr` propane).
-- **Fastest Payback States:** Florida (`$10,111/yr`, `1.5 yrs`), Connecticut (`$7,475/yr`, `2.0 yrs`), New Jersey (`$7,304/yr`, `2.1 yrs`), Delaware (`$7,296/yr`, `2.1 yrs`), and Alabama (`$7,158/yr`, `2.1 yrs`).
+- **Fastest Payback States:** Florida (`$10,111/yr`, `1.5 yrs`), Connecticut (`$7,476/yr`, `2.0 yrs`), New Jersey (`$7,304/yr`, `2.1 yrs`), Delaware (`$7,296/yr`, `2.1 yrs`), and Alabama (`$7,158/yr`, `2.1 yrs`).
 - **Narrowest Spread (Midwest PADD 2 Propane Hubs):** Iowa (`$3,025/yr`, `5.0 yrs`), Nebraska (`$3,057/yr`, `4.9 yrs`), North Dakota (`$3,152/yr`, `4.8 yrs`).
 - **Steepest YoY Industrial Power Spikes:** Washington, D.C. (`+39.9%`), Ohio (`+25.2%`), Hawaii (`+21.9%`), Maryland (`+21.3%`), and Delaware (`+20.4%`).
 
